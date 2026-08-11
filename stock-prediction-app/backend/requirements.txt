@@ -1,0 +1,27 @@
+# Backend Requirements
+# Python 3.9+
+
+# Web Framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+
+# Machine Learning & Data Processing
+scikit-learn==1.5.1
+pandas==2.2.2
+numpy==1.26.4
+
+# Stock Data
+yfinance>=0.2.40
+
+# CORS Middleware
+python-multipart==0.0.9
+
+# Validation
+pydantic==2.8.2
+pydantic-settings==2.4.0
+
+# HTTP requests
+requests==2.32.3
+
+# Date handling
+python-dateutil==2.9.0
