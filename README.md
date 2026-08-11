@@ -33,10 +33,10 @@ A sophisticated full-stack stock price prediction application featuring machine 
          │
     ┌────┴────┐
     ▼         ▼
-┌───────┐ ┌────────┐
-│yFinance│ │  ML    │
-│  API  │ │ Model  │
-└───────┘ └────────┘
+┌────────┐ ┌────────┐
+│yFinance│ │   ML   │
+│  API   │ │ Model  │
+└────────┘ └────────┘
 ```
 
 ## 🚀 Quick Start Guide
