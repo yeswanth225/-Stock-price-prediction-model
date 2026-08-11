@@ -1,0 +1,5 @@
+# Explicitly set default behavior for text files
+* text=auto
+
+# Ensure markdown files are always treated as UTF-8 text
+*.md text eol=lf
